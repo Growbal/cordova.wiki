@@ -8,4 +8,4 @@
 　npm install -g cordova
 ```
 2.　Androidのエミュレーターのインストール  
-[AndroidStdio](https://developer.android.com/studio/ "AndroidStdio")  
+[AndroidStdio](https://developer.android.com/studio/ "　　AndroidStdio　　")をインストール  
