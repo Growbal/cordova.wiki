@@ -10,5 +10,5 @@ Welcome to the cordova wiki!
 　npm install -g cordova
 ```
 2.Androidのエミュレーターのインストール  
-(AndroidStdio)[https://developer.android.com/studio/]
+(AndroidStdio)[https://developer.android.com/studio/ "AndroidStdio"]
 
