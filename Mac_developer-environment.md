@@ -3,9 +3,9 @@
 - nodebrewのインストール。  
 - nodejsのインストールと簡単な使い方    
 
-1.　cordovaのインストール  
+## 1.　cordovaのインストール  
 ```
 　npm install -g cordova
 ```
-2.　Androidのエミュレーターのインストール  
+## 2.　Androidのエミュレーターのインストール  
 [AndroidStdio](https://developer.android.com/studio/ "　　AndroidStdio　　")をインストール  
