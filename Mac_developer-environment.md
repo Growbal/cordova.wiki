@@ -11,4 +11,10 @@
 [AndroidStdio](https://developer.android.com/studio/ "　　AndroidStdio　　")をインストール  
 
 ## 3.エミュレーターのVersionの指定方法  
-いろいろやる
+
+インストール後に
+Android Studioを開く-->　ConfigureをクリックしSDK Preferencesを選択
+
+左側のタブにAndroid SDKの欄があるので選択し、SDK Platforms Android7.1.1を選択してOKボタンを押す。
+インストールをする。
+
